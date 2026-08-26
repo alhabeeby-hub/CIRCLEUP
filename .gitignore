@@ -14,8 +14,6 @@ scripts/dist/
 contracts/target/
 
 # Environment files
-.env
-.env.local
 .env.*.local
 indexer/.env
 app/.env.local
@@ -34,7 +32,6 @@ yarn-error.log*
 Thumbs.db
 
 # Editor
-.vscode/settings.json
 *.suo
 *.ntvs*
 *.njsproj
@@ -46,3 +43,7 @@ contracts/target/
 # Note: Cargo.lock IS committed (pinned deps for CI reproducibility)
 
 .cargo-home-temp/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
